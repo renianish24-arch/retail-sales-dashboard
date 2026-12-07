@@ -1,6 +1,6 @@
 # Retail Sales Dashboard (SQL + Power BI + Tableau Public)
 
-**Live demo (Streamlit):** https://<your-app>.streamlit.app
+**Live demo (Streamlit):https://<your-app>.streamlit.app](https://retail-sales-dashboard-bzgycbucpmsupgor2ahnnq.streamlit.app/)
 
 End-to-end analytics project: raw retail transactions are cleaned and modelled with **SQL**, then visualised in interactive dashboards in **Power BI**, **Tableau Public** and a **Streamlit** web app (Python, Plotly).
 
