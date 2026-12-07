@@ -1,0 +1,28 @@
+product_id,product_name,category,sub_category,list_price
+P1005,Laptop Air 13,Electronics,Computers,899.0
+P1022,Men's Jacket,Clothing,Men,119.0
+P1009,Earbuds,Electronics,Audio,59.0
+P1002,Smartphone Lite,Electronics,Phones,349.0
+P1017,Notebook Pack,Office Supplies,Paper,12.0
+P1013,Coffee Table,Furniture,Tables,159.0
+P1012,Standing Desk,Furniture,Tables,549.0
+P1008,Bluetooth Speaker,Electronics,Audio,79.0
+P1014,Bookshelf,Furniture,Storage,129.0
+P1016,Printer Paper (500),Office Supplies,Paper,9.0
+P1019,Binder Set,Office Supplies,Binders,18.0
+P1006,Wireless Mouse,Electronics,Computers,29.0
+P1007,Noise-Cancel Headphones,Electronics,Audio,249.0
+P1004,Laptop Pro 14,Electronics,Computers,1299.0
+P1020,Marker Set,Office Supplies,Art,14.0
+P1018,Ring Binder,Office Supplies,Binders,6.0
+P1001,Smartphone X,Electronics,Phones,699.0
+P1023,Men's T-Shirt,Clothing,Men,22.0
+P1010,Ergonomic Chair,Furniture,Chairs,329.0
+P1015,Filing Cabinet,Furniture,Storage,179.0
+P1021,Sketch Pad,Office Supplies,Art,11.0
+P1003,Phone Case,Electronics,Phones,19.0
+P1025,Women's Sneakers,Clothing,Women,95.0
+P1026,Backpack,Clothing,Accessories,65.0
+P1024,Women's Dress,Clothing,Women,79.0
+P1027,Sunglasses,Clothing,Accessories,45.0
+P1011,Dining Chair,Furniture,Chairs,89.0

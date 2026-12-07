@@ -1,0 +1,801 @@
+customer_id,customer_name,segment,region,state,city
+C10679,Priya Lopez,Consumer,North,Pennsylvania,Philadelphia
+C10368,Arjun Patel,Consumer,East,New Jersey,Newark
+C10370,Elizabeth Williams,Consumer,West,Washington,Seattle
+C10593,Michael Garcia,Consumer,North,New York,Buffalo
+C10530,Elizabeth Davis,Consumer,North,Massachusetts,Boston
+C10619,Priya Wilson,Home Office,East,North Carolina,Charlotte
+C10192,John Williams,Corporate,West,California,Los Angeles
+C10421,Emma Jones,Home Office,West,California,San Diego
+C10587,John Brown,Corporate,North,New York,New York
+C10653,Patricia Davis,Home Office,South,Texas,Dallas
+C10271,Michael Chen,Consumer,North,Pennsylvania,Philadelphia
+C10488,Elizabeth Johnson,Consumer,East,New Jersey,Newark
+C10794,Carlos Wilson,Home Office,East,Virginia,Richmond
+C10359,David Davis,Corporate,West,California,Los Angeles
+C10291,Aisha Smith,Consumer,North,New York,Buffalo
+C10121,Jennifer Taylor,Home Office,South,Texas,Dallas
+C10434,Emma Taylor,Consumer,South,Florida,Miami
+C10142,Noah Taylor,Consumer,North,New York,Buffalo
+C10714,Aisha Nguyen,Home Office,West,Colorado,Denver
+C10615,James Khan,Consumer,South,Florida,Miami
+C10411,Carlos Johnson,Corporate,North,New York,New York
+C10531,James Miller,Corporate,South,Texas,Houston
+C10089,Patricia Wilson,Home Office,North,Massachusetts,Boston
+C10573,John Patel,Home Office,South,Texas,Houston
+C10264,Omar Garcia,Home Office,North,New York,Buffalo
+C10029,Emma Jones,Home Office,East,North Carolina,Charlotte
+C10324,Robert Williams,Corporate,South,Georgia,Atlanta
+C10409,Patricia Johnson,Consumer,South,Georgia,Atlanta
+C10276,Noah Kumar,Home Office,South,Georgia,Atlanta
+C10235,Omar Miller,Consumer,North,New York,New York
+C10555,Jennifer Taylor,Corporate,North,Massachusetts,Boston
+C10287,Aisha Jones,Home Office,North,Pennsylvania,Philadelphia
+C10356,Omar Taylor,Corporate,North,Pennsylvania,Philadelphia
+C10013,Wei Patel,Consumer,South,Georgia,Atlanta
+C10374,Priya Taylor,Consumer,East,North Carolina,Charlotte
+C10485,Robert Brown,Home Office,North,New York,Buffalo
+C10308,Priya Kumar,Consumer,East,Virginia,Richmond
+C10645,Emma Khan,Consumer,West,California,Los Angeles
+C10696,James Garcia,Consumer,North,Massachusetts,Boston
+C10346,Arjun Johnson,Consumer,South,Georgia,Atlanta
+C10278,Michael Lopez,Home Office,West,California,San Diego
+C10258,Elizabeth Wilson,Consumer,East,Virginia,Richmond
+C10562,John Garcia,Consumer,North,Pennsylvania,Philadelphia
+C10400,Wei Patel,Corporate,East,Virginia,Richmond
+C10612,John Garcia,Consumer,East,Virginia,Richmond
+C10233,Arjun Smith,Home Office,North,Pennsylvania,Philadelphia
+C10777,Noah Williams,Corporate,East,North Carolina,Charlotte
+C10307,Noah Garcia,Consumer,West,California,San Diego
+C10733,Mary Garcia,Corporate,East,Virginia,Richmond
+C10628,Patricia Chen,Consumer,East,New Jersey,Newark
+C10071,David Williams,Consumer,North,Massachusetts,Boston
+C10193,Jennifer Miller,Corporate,West,Colorado,Denver
+C10009,Robert Johnson,Corporate,East,Virginia,Richmond
+C10381,Priya Kumar,Home Office,North,New York,New York
+C10402,Mary Williams,Corporate,South,Texas,Houston
+C10787,Robert Kumar,Corporate,West,California,San Diego
+C10682,Sofia Johnson,Corporate,West,California,San Diego
+C10654,Priya Patel,Corporate,North,New York,Buffalo
+C10406,Emma Khan,Consumer,East,Virginia,Richmond
+C10092,Aisha Wilson,Home Office,West,California,San Diego
+C10062,Carlos Nguyen,Consumer,East,Virginia,Richmond
+C10450,Wei Williams,Corporate,West,Washington,Seattle
+C10614,Liam Garcia,Consumer,North,Pennsylvania,Philadelphia
+C10465,Robert Garcia,Consumer,North,Pennsylvania,Philadelphia
+C10397,Aisha Williams,Corporate,North,Massachusetts,Boston
+C10133,Aisha Taylor,Corporate,North,New York,New York
+C10398,Carlos Jones,Corporate,West,California,San Diego
+C10082,Carlos Miller,Consumer,West,Colorado,Denver
+C10726,Patricia Taylor,Consumer,North,New York,Buffalo
+C10532,Omar Wilson,Corporate,South,Georgia,Atlanta
+C10184,Arjun Kumar,Consumer,East,Maryland,Baltimore
+C10564,Priya Patel,Home Office,South,Texas,Dallas
+C10423,Michael Johnson,Corporate,West,California,Los Angeles
+C10407,James Kumar,Home Office,South,Georgia,Atlanta
+C10567,Emma Wilson,Consumer,West,Colorado,Denver
+C10597,Emma Smith,Corporate,East,Maryland,Baltimore
+C10707,Robert Brown,Corporate,North,New York,New York
+C10790,Priya Taylor,Home Office,South,Texas,Houston
+C10617,John Chen,Home Office,East,North Carolina,Charlotte
+C10515,Jennifer Chen,Corporate,East,Virginia,Richmond
+C10136,Linda Brown,Consumer,North,Pennsylvania,Philadelphia
+C10445,Mary Smith,Corporate,South,Texas,Dallas
+C10253,John Patel,Consumer,South,Georgia,Atlanta
+C10609,Priya Garcia,Corporate,South,Georgia,Atlanta
+C10758,John Garcia,Corporate,North,Pennsylvania,Philadelphia
+C10551,Michael Jones,Consumer,North,Pennsylvania,Philadelphia
+C10019,Robert Johnson,Consumer,South,Georgia,Atlanta
+C10055,Jennifer Wilson,Consumer,West,Washington,Seattle
+C10111,Jennifer Brown,Corporate,South,Florida,Miami
+C10497,Carlos Garcia,Consumer,East,North Carolina,Charlotte
+C10041,Jennifer Patel,Consumer,North,New York,Buffalo
+C10364,Aisha Khan,Home Office,South,Florida,Miami
+C10141,Jennifer Williams,Consumer,North,New York,New York
+C10247,Wei Smith,Consumer,East,New Jersey,Newark
+C10441,Linda Miller,Corporate,North,New York,New York
+C10150,David Johnson,Home Office,North,New York,New York
+C10621,Mary Khan,Corporate,North,New York,New York
+C10034,James Williams,Corporate,South,Georgia,Atlanta
+C10722,Jennifer Taylor,Consumer,West,California,Los Angeles
+C10451,Wei Chen,Corporate,South,Georgia,Atlanta
+C10662,David Williams,Consumer,East,Virginia,Richmond
+C10424,Michael Miller,Home Office,North,New York,New York
+C10093,David Taylor,Home Office,North,Massachusetts,Boston
+C10388,Elizabeth Smith,Home Office,South,Florida,Miami
+C10186,Patricia Davis,Home Office,North,New York,Buffalo
+C10453,Robert Chen,Consumer,North,New York,Buffalo
+C10213,James Jones,Consumer,East,Maryland,Baltimore
+C10618,Priya Garcia,Consumer,West,Washington,Seattle
+C10677,David Garcia,Consumer,South,Texas,Dallas
+C10138,Carlos Kumar,Consumer,West,California,San Diego
+C10112,Patricia Smith,Home Office,West,Washington,Seattle
+C10438,James Smith,Corporate,North,New York,Buffalo
+C10505,Carlos Taylor,Consumer,South,Texas,Dallas
+C10425,James Miller,Consumer,South,Florida,Miami
+C10289,Emma Nguyen,Home Office,North,Massachusetts,Boston
+C10342,Wei Nguyen,Consumer,North,New York,New York
+C10643,Robert Nguyen,Consumer,West,Washington,Seattle
+C10363,Mary Jones,Home Office,South,Texas,Dallas
+C10170,Wei Khan,Corporate,North,New York,Buffalo
+C10033,Linda Williams,Consumer,West,California,San Diego
+C10538,Robert Brown,Home Office,East,New Jersey,Newark
+C10513,Noah Nguyen,Home Office,West,Colorado,Denver
+C10479,Arjun Williams,Corporate,East,New Jersey,Newark
+C10198,Emma Brown,Consumer,North,New York,Buffalo
+C10556,John Patel,Consumer,West,Colorado,Denver
+C10319,John Williams,Consumer,East,New Jersey,Newark
+C10056,Omar Smith,Corporate,West,Colorado,Denver
+C10457,John Khan,Consumer,West,California,Los Angeles
+C10716,Carlos Garcia,Corporate,North,New York,Buffalo
+C10230,Patricia Lopez,Consumer,North,New York,Buffalo
+C10357,James Lopez,Consumer,East,Virginia,Richmond
+C10310,Sofia Patel,Corporate,South,Florida,Miami
+C10394,Omar Lopez,Corporate,East,North Carolina,Charlotte
+C10080,Jennifer Kumar,Corporate,North,New York,Buffalo
+C10181,Linda Taylor,Corporate,North,New York,Buffalo
+C10336,Elizabeth Taylor,Corporate,West,Colorado,Denver
+C10404,Wei Wilson,Consumer,West,California,San Diego
+C10148,Noah Johnson,Consumer,South,Texas,Dallas
+C10461,Robert Lopez,Consumer,South,Texas,Dallas
+C10730,Carlos Chen,Corporate,South,Texas,Houston
+C10769,Michael Chen,Home Office,South,Florida,Miami
+C10685,Mary Smith,Consumer,South,Georgia,Atlanta
+C10302,Michael Kumar,Consumer,West,California,San Diego
+C10673,Aisha Kumar,Corporate,East,Maryland,Baltimore
+C10282,Jennifer Patel,Consumer,East,North Carolina,Charlotte
+C10541,Noah Kumar,Corporate,East,Maryland,Baltimore
+C10546,Liam Nguyen,Consumer,West,Washington,Seattle
+C10460,Jennifer Nguyen,Consumer,West,California,Los Angeles
+C10671,Elizabeth Miller,Consumer,East,Virginia,Richmond
+C10070,Linda Davis,Consumer,North,New York,Buffalo
+C10580,Jennifer Wilson,Consumer,West,California,Los Angeles
+C10684,Jennifer Williams,Consumer,South,Texas,Dallas
+C10183,Carlos Kumar,Home Office,North,New York,New York
+C10510,Linda Kumar,Consumer,East,New Jersey,Newark
+C10072,Omar Khan,Consumer,West,Colorado,Denver
+C10699,Patricia Patel,Consumer,East,New Jersey,Newark
+C10208,David Miller,Consumer,East,Virginia,Richmond
+C10738,Mary Nguyen,Corporate,West,California,Los Angeles
+C10670,Priya Patel,Consumer,South,Texas,Houston
+C10249,Patricia Davis,Consumer,West,Colorado,Denver
+C10626,Robert Williams,Consumer,South,Texas,Dallas
+C10756,Jennifer Williams,Consumer,West,Washington,Seattle
+C10379,Mary Khan,Home Office,West,Washington,Seattle
+C10608,Aisha Smith,Consumer,North,Massachusetts,Boston
+C10185,Carlos Kumar,Corporate,East,New Jersey,Newark
+C10371,Aisha Miller,Corporate,South,Texas,Dallas
+C10153,Patricia Garcia,Consumer,South,Texas,Dallas
+C10215,Omar Brown,Corporate,North,Massachusetts,Boston
+C10739,Jennifer Garcia,Home Office,West,California,San Diego
+C10334,Liam Patel,Consumer,West,California,Los Angeles
+C10625,Patricia Williams,Consumer,South,Florida,Miami
+C10501,Emma Garcia,Consumer,East,New Jersey,Newark
+C10606,Michael Taylor,Corporate,West,Washington,Seattle
+C10035,Mary Chen,Consumer,East,North Carolina,Charlotte
+C10086,Wei Taylor,Corporate,South,Georgia,Atlanta
+C10791,John Lopez,Corporate,South,Florida,Miami
+C10477,John Nguyen,Consumer,North,Pennsylvania,Philadelphia
+C10274,John Garcia,Corporate,East,Maryland,Baltimore
+C10126,Omar Lopez,Consumer,South,Florida,Miami
+C10068,Sofia Davis,Corporate,North,Pennsylvania,Philadelphia
+C10455,Arjun Khan,Consumer,East,New Jersey,Newark
+C10661,Jennifer Taylor,Corporate,North,New York,Buffalo
+C10314,Carlos Lopez,Corporate,South,Texas,Houston
+C10362,Sofia Miller,Consumer,North,Pennsylvania,Philadelphia
+C10166,Elizabeth Kumar,Home Office,West,Colorado,Denver
+C10309,Carlos Lopez,Consumer,South,Texas,Dallas
+C10160,Elizabeth Smith,Corporate,North,Massachusetts,Boston
+C10335,James Taylor,Corporate,East,New Jersey,Newark
+C10474,Emma Smith,Corporate,East,Maryland,Baltimore
+C10506,Linda Kumar,Corporate,North,New York,New York
+C10652,Elizabeth Kumar,Consumer,West,Colorado,Denver
+C10784,Arjun Miller,Consumer,South,Texas,Houston
+C10644,David Chen,Home Office,North,Massachusetts,Boston
+C10060,Mary Williams,Home Office,South,Florida,Miami
+C10543,Elizabeth Johnson,Corporate,South,Georgia,Atlanta
+C10351,Noah Brown,Home Office,West,Colorado,Denver
+C10705,Aisha Chen,Home Office,North,New York,Buffalo
+C10020,Sofia Williams,Corporate,West,Washington,Seattle
+C10122,Noah Patel,Consumer,North,Pennsylvania,Philadelphia
+C10190,Michael Patel,Consumer,East,Virginia,Richmond
+C10165,Sofia Chen,Corporate,West,Colorado,Denver
+C10223,Carlos Khan,Consumer,South,Georgia,Atlanta
+C10113,Michael Williams,Consumer,West,California,San Diego
+C10320,Priya Lopez,Home Office,South,Texas,Dallas
+C10675,Aisha Lopez,Corporate,South,Georgia,Atlanta
+C10173,John Nguyen,Consumer,South,Texas,Dallas
+C10435,Robert Johnson,Corporate,North,New York,New York
+C10151,Carlos Patel,Consumer,West,Washington,Seattle
+C10157,Noah Taylor,Consumer,South,Georgia,Atlanta
+C10724,Linda Khan,Consumer,North,Pennsylvania,Philadelphia
+C10503,James Taylor,Home Office,West,California,Los Angeles
+C10760,Noah Kumar,Corporate,North,Pennsylvania,Philadelphia
+C10678,Linda Lopez,Corporate,West,Colorado,Denver
+C10472,Linda Chen,Home Office,East,New Jersey,Newark
+C10585,David Garcia,Corporate,South,Texas,Houston
+C10373,Omar Davis,Consumer,North,Massachusetts,Boston
+C10232,David Smith,Corporate,West,California,Los Angeles
+C10275,Mary Nguyen,Corporate,North,Massachusetts,Boston
+C10650,Noah Khan,Consumer,North,Pennsylvania,Philadelphia
+C10416,Liam Garcia,Consumer,South,Florida,Miami
+C10447,Mary Davis,Home Office,East,North Carolina,Charlotte
+C10144,Liam Miller,Home Office,North,Massachusetts,Boston
+C10509,Mary Wilson,Corporate,North,Pennsylvania,Philadelphia
+C10110,Liam Miller,Corporate,North,New York,Buffalo
+C10717,John Taylor,Corporate,East,Virginia,Richmond
+C10372,David Jones,Home Office,North,Pennsylvania,Philadelphia
+C10688,Mary Miller,Consumer,South,Texas,Dallas
+C10243,Patricia Smith,Consumer,West,Colorado,Denver
+C10786,Liam Johnson,Corporate,North,Massachusetts,Boston
+C10103,Liam Smith,Home Office,West,California,Los Angeles
+C10590,Carlos Jones,Consumer,North,New York,New York
+C10087,James Brown,Corporate,South,Georgia,Atlanta
+C10024,Jennifer Brown,Home Office,South,Florida,Miami
+C10539,Wei Lopez,Corporate,North,New York,New York
+C10134,David Taylor,Home Office,South,Georgia,Atlanta
+C10242,Elizabeth Miller,Consumer,North,New York,New York
+C10332,Liam Jones,Corporate,South,Georgia,Atlanta
+C10380,Elizabeth Johnson,Home Office,West,Washington,Seattle
+C10480,Arjun Garcia,Corporate,North,Massachusetts,Boston
+C10155,Patricia Khan,Consumer,South,Florida,Miami
+C10168,Priya Miller,Consumer,South,Texas,Dallas
+C10427,Linda Chen,Consumer,East,Maryland,Baltimore
+C10660,Patricia Smith,Corporate,West,California,San Diego
+C10022,Emma Patel,Corporate,East,North Carolina,Charlotte
+C10318,Michael Kumar,Corporate,North,Pennsylvania,Philadelphia
+C10437,Carlos Lopez,Consumer,East,North Carolina,Charlotte
+C10476,Sofia Taylor,Corporate,West,California,Los Angeles
+C10187,Elizabeth Smith,Corporate,South,Florida,Miami
+C10687,Sofia Nguyen,Consumer,South,Texas,Houston
+C10489,Priya Brown,Consumer,West,California,Los Angeles
+C10405,Emma Jones,Consumer,West,California,San Diego
+C10028,Robert Williams,Home Office,North,Massachusetts,Boston
+C10023,Sofia Garcia,Consumer,West,Colorado,Denver
+C10695,Wei Smith,Home Office,West,Washington,Seattle
+C10507,Jennifer Wilson,Corporate,North,Massachusetts,Boston
+C10225,Aisha Williams,Corporate,South,Georgia,Atlanta
+C10633,Elizabeth Williams,Consumer,North,New York,New York
+C10571,James Khan,Home Office,East,North Carolina,Charlotte
+C10109,James Jones,Consumer,West,Washington,Seattle
+C10252,Michael Lopez,Corporate,South,Texas,Houston
+C10031,Emma Miller,Home Office,South,Texas,Dallas
+C10665,John Garcia,Consumer,South,Texas,Houston
+C10312,John Wilson,Home Office,South,Georgia,Atlanta
+C10689,Omar Miller,Home Office,East,North Carolina,Charlotte
+C10798,Michael Johnson,Corporate,West,California,San Diego
+C10729,Carlos Chen,Corporate,West,Washington,Seattle
+C10454,Priya Smith,Home Office,East,New Jersey,Newark
+C10547,Robert Smith,Corporate,South,Georgia,Atlanta
+C10124,Aisha Wilson,Corporate,East,Maryland,Baltimore
+C10582,Patricia Williams,Consumer,South,Texas,Dallas
+C10569,Michael Davis,Home Office,South,Texas,Dallas
+C10697,David Johnson,Consumer,North,New York,New York
+C10268,Wei Jones,Home Office,West,Colorado,Denver
+C10781,Wei Kumar,Consumer,North,Massachusetts,Boston
+C10367,Elizabeth Kumar,Consumer,North,Pennsylvania,Philadelphia
+C10021,Emma Smith,Corporate,South,Texas,Dallas
+C10240,Patricia Kumar,Consumer,North,New York,New York
+C10234,Wei Williams,Corporate,North,Massachusetts,Boston
+C10630,Mary Khan,Consumer,East,Virginia,Richmond
+C10331,Elizabeth Williams,Consumer,East,Virginia,Richmond
+C10045,David Wilson,Home Office,North,New York,New York
+C10343,Liam Chen,Corporate,North,Massachusetts,Boston
+C10607,Robert Johnson,Consumer,East,Maryland,Baltimore
+C10075,Omar Brown,Consumer,South,Florida,Miami
+C10131,Emma Jones,Consumer,North,Massachusetts,Boston
+C10676,Emma Garcia,Home Office,South,Georgia,Atlanta
+C10692,Mary Kumar,Consumer,South,Florida,Miami
+C10199,Arjun Brown,Corporate,South,Florida,Miami
+C10046,Elizabeth Miller,Consumer,South,Texas,Dallas
+C10674,Mary Miller,Consumer,North,New York,Buffalo
+C10206,Arjun Miller,Consumer,East,Virginia,Richmond
+C10710,Patricia Brown,Consumer,South,Florida,Miami
+C10385,Omar Chen,Home Office,North,New York,Buffalo
+C10468,Wei Chen,Consumer,South,Georgia,Atlanta
+C10195,Elizabeth Chen,Home Office,North,New York,Buffalo
+C10599,Jennifer Smith,Consumer,West,Colorado,Denver
+C10666,Noah Kumar,Consumer,East,North Carolina,Charlotte
+C10637,David Johnson,Consumer,North,New York,Buffalo
+C10026,Omar Smith,Corporate,North,Massachusetts,Boston
+C10526,Mary Johnson,Corporate,East,New Jersey,Newark
+C10764,Michael Taylor,Consumer,East,Virginia,Richmond
+C10776,James Khan,Consumer,South,Texas,Dallas
+C10473,Liam Miller,Consumer,South,Texas,Dallas
+C10512,Linda Miller,Corporate,South,Texas,Houston
+C10339,Priya Lopez,Home Office,East,Virginia,Richmond
+C10239,Sofia Patel,Corporate,East,New Jersey,Newark
+C10212,John Jones,Consumer,West,California,Los Angeles
+C10620,Robert Lopez,Consumer,North,Massachusetts,Boston
+C10180,Jennifer Garcia,Corporate,North,New York,Buffalo
+C10246,Liam Nguyen,Home Office,North,New York,New York
+C10128,Michael Chen,Consumer,South,Georgia,Atlanta
+C10106,Sofia Patel,Consumer,South,Texas,Dallas
+C10256,Priya Jones,Home Office,East,Virginia,Richmond
+C10197,Emma Lopez,Home Office,West,California,San Diego
+C10378,Jennifer Nguyen,Home Office,South,Texas,Houston
+C10550,Emma Jones,Consumer,South,Texas,Dallas
+C10014,Mary Davis,Corporate,West,Washington,Seattle
+C10613,Aisha Chen,Corporate,East,New Jersey,Newark
+C10681,Michael Brown,Consumer,North,New York,New York
+C10520,Robert Khan,Consumer,East,New Jersey,Newark
+C10311,Wei Lopez,Consumer,East,North Carolina,Charlotte
+C10494,Robert Brown,Consumer,North,Massachusetts,Boston
+C10074,Noah Nguyen,Consumer,North,Pennsylvania,Philadelphia
+C10384,Elizabeth Miller,Corporate,East,North Carolina,Charlotte
+C10422,Robert Wilson,Consumer,South,Florida,Miami
+C10767,Emma Kumar,Consumer,West,California,Los Angeles
+C10296,James Lopez,Consumer,East,Virginia,Richmond
+C10419,Emma Taylor,Consumer,South,Florida,Miami
+C10217,Mary Kumar,Home Office,South,Georgia,Atlanta
+C10770,Emma Smith,Consumer,South,Texas,Houston
+C10018,Sofia Khan,Corporate,West,Colorado,Denver
+C10690,Linda Davis,Corporate,North,New York,New York
+C10446,Sofia Chen,Consumer,East,North Carolina,Charlotte
+C10229,Liam Miller,Consumer,West,Colorado,Denver
+C10119,Linda Williams,Consumer,South,Florida,Miami
+C10680,Patricia Taylor,Consumer,North,Pennsylvania,Philadelphia
+C10304,Wei Wilson,Consumer,North,Pennsylvania,Philadelphia
+C10720,Noah Brown,Consumer,West,Colorado,Denver
+C10490,Linda Garcia,Home Office,East,Maryland,Baltimore
+C10734,Noah Miller,Consumer,South,Texas,Dallas
+C10164,Noah Jones,Consumer,East,New Jersey,Newark
+C10224,Priya Patel,Consumer,South,Texas,Houston
+C10386,John Taylor,Consumer,North,New York,New York
+C10377,Robert Davis,Home Office,South,Texas,Houston
+C10601,Liam Davis,Corporate,West,California,San Diego
+C10322,Michael Jones,Consumer,West,Washington,Seattle
+C10036,Aisha Miller,Consumer,North,Massachusetts,Boston
+C10566,Robert Wilson,Home Office,North,New York,New York
+C10391,Linda Davis,Consumer,East,Virginia,Richmond
+C10209,Michael Smith,Consumer,West,California,San Diego
+C10127,Carlos Patel,Consumer,South,Florida,Miami
+C10011,Arjun Garcia,Corporate,South,Texas,Dallas
+C10044,Wei Johnson,Consumer,South,Texas,Dallas
+C10433,Aisha Taylor,Consumer,South,Florida,Miami
+C10785,Linda Patel,Consumer,South,Georgia,Atlanta
+C10504,Omar Taylor,Home Office,North,New York,Buffalo
+C10482,Patricia Patel,Consumer,West,California,San Diego
+C10410,James Davis,Corporate,West,California,San Diego
+C10254,Robert Garcia,Corporate,North,Massachusetts,Boston
+C10683,Michael Chen,Consumer,West,Washington,Seattle
+C10094,Elizabeth Davis,Consumer,East,Virginia,Richmond
+C10491,Carlos Davis,Corporate,East,Virginia,Richmond
+C10042,Emma Brown,Consumer,South,Texas,Houston
+C10259,Elizabeth Williams,Consumer,South,Texas,Houston
+C10634,Wei Taylor,Consumer,South,Texas,Houston
+C10735,Michael Chen,Consumer,North,New York,Buffalo
+C10171,Mary Jones,Consumer,West,Washington,Seattle
+C10408,Linda Davis,Corporate,South,Texas,Dallas
+C10622,Sofia Taylor,Home Office,South,Texas,Dallas
+C10277,Linda Kumar,Consumer,West,California,San Diego
+C10797,James Smith,Corporate,North,New York,New York
+C10333,Liam Johnson,Home Office,North,Pennsylvania,Philadelphia
+C10747,Sofia Smith,Home Office,East,Virginia,Richmond
+C10540,Linda Patel,Corporate,West,Colorado,Denver
+C10778,Robert Lopez,Corporate,West,California,Los Angeles
+C10640,Linda Taylor,Corporate,West,California,San Diego
+C10486,Priya Wilson,Consumer,West,Washington,Seattle
+C10265,Priya Johnson,Consumer,South,Florida,Miami
+C10775,Sofia Khan,Home Office,East,Maryland,Baltimore
+C10039,Patricia Johnson,Corporate,South,Texas,Houston
+C10442,David Khan,Corporate,East,Virginia,Richmond
+C10090,Emma Chen,Corporate,North,New York,Buffalo
+C10328,Mary Brown,Consumer,West,Washington,Seattle
+C10266,Patricia Khan,Consumer,West,Colorado,Denver
+C10358,Liam Kumar,Home Office,South,Texas,Houston
+C10752,Elizabeth Johnson,Consumer,West,California,San Diego
+C10691,Patricia Khan,Consumer,East,Virginia,Richmond
+C10222,Patricia Miller,Consumer,South,Texas,Dallas
+C10361,Patricia Miller,Consumer,North,Massachusetts,Boston
+C10383,Carlos Patel,Consumer,North,New York,New York
+C10178,Elizabeth Smith,Consumer,West,California,Los Angeles
+C10079,Elizabeth Jones,Consumer,East,Virginia,Richmond
+C10306,Omar Patel,Home Office,East,Virginia,Richmond
+C10163,Linda Wilson,Home Office,South,Texas,Dallas
+C10709,Mary Kumar,Corporate,South,Texas,Houston
+C10500,Sofia Jones,Consumer,North,Massachusetts,Boston
+C10393,Michael Davis,Corporate,South,Texas,Dallas
+C10524,Aisha Patel,Home Office,North,New York,Buffalo
+C10010,Linda Brown,Home Office,East,Virginia,Richmond
+C10203,Emma Jones,Consumer,West,California,Los Angeles
+C10591,Carlos Johnson,Consumer,North,Pennsylvania,Philadelphia
+C10325,Sofia Williams,Corporate,South,Texas,Dallas
+C10466,Robert Lopez,Consumer,South,Texas,Dallas
+C10389,Mary Brown,Corporate,North,Pennsylvania,Philadelphia
+C10592,Wei Taylor,Home Office,North,New York,Buffalo
+C10464,Jennifer Jones,Corporate,East,Maryland,Baltimore
+C10698,James Johnson,Corporate,East,North Carolina,Charlotte
+C10763,Linda Miller,Consumer,East,New Jersey,Newark
+C10594,Mary Davis,Home Office,North,New York,Buffalo
+C10702,Noah Brown,Consumer,South,Texas,Houston
+C10088,Omar Wilson,Consumer,West,Washington,Seattle
+C10431,Liam Nguyen,Consumer,West,California,Los Angeles
+C10403,Sofia Garcia,Consumer,West,California,San Diego
+C10057,Patricia Jones,Home Office,East,Virginia,Richmond
+C10063,John Johnson,Consumer,East,North Carolina,Charlotte
+C10107,Emma Johnson,Consumer,West,California,San Diego
+C10241,Elizabeth Johnson,Corporate,East,New Jersey,Newark
+C10284,Sofia Johnson,Home Office,West,Colorado,Denver
+C10751,Emma Davis,Consumer,South,Texas,Dallas
+C10069,Mary Taylor,Consumer,North,New York,New York
+C10059,Michael Patel,Corporate,South,Georgia,Atlanta
+C10064,Mary Kumar,Consumer,West,Washington,Seattle
+C10201,Carlos Kumar,Corporate,West,Washington,Seattle
+C10766,Priya Khan,Home Office,North,Massachusetts,Boston
+C10603,Linda Khan,Corporate,South,Texas,Houston
+C10244,Wei Davis,Consumer,South,Texas,Dallas
+C10321,Jennifer Garcia,Home Office,East,Virginia,Richmond
+C10420,John Wilson,Consumer,North,Massachusetts,Boston
+C10345,Robert Khan,Consumer,South,Florida,Miami
+C10753,Priya Johnson,Consumer,West,California,San Diego
+C10292,Elizabeth Nguyen,Corporate,East,Maryland,Baltimore
+C10553,Robert Nguyen,Consumer,East,Maryland,Baltimore
+C10123,Sofia Taylor,Consumer,East,Maryland,Baltimore
+C10120,Carlos Khan,Consumer,North,New York,Buffalo
+C10323,Emma Lopez,Consumer,North,New York,Buffalo
+C10037,Aisha Nguyen,Consumer,South,Texas,Dallas
+C10272,John Jones,Consumer,West,California,San Diego
+C10004,Emma Nguyen,Corporate,South,Texas,Houston
+C10629,Emma Patel,Consumer,North,Massachusetts,Boston
+C10646,James Nguyen,Consumer,East,Virginia,Richmond
+C10774,David Williams,Consumer,North,New York,New York
+C10549,Omar Nguyen,Consumer,West,California,San Diego
+C10236,Arjun Kumar,Consumer,South,Texas,Dallas
+C10135,Robert Johnson,Consumer,North,New York,New York
+C10016,Aisha Khan,Consumer,West,Colorado,Denver
+C10483,Wei Wilson,Consumer,North,Massachusetts,Boston
+C10732,Arjun Kumar,Consumer,North,Massachusetts,Boston
+C10577,David Chen,Consumer,South,Georgia,Atlanta
+C10581,Arjun Miller,Consumer,South,Texas,Dallas
+C10706,Patricia Taylor,Corporate,North,New York,New York
+C10330,David Miller,Home Office,South,Florida,Miami
+C10693,Noah Chen,Corporate,West,California,San Diego
+C10139,Noah Johnson,Consumer,West,California,San Diego
+C10006,Michael Chen,Consumer,East,Virginia,Richmond
+C10001,Linda Davis,Corporate,East,North Carolina,Charlotte
+C10260,Omar Khan,Corporate,East,North Carolina,Charlotte
+C10586,Emma Davis,Home Office,North,New York,Buffalo
+C10182,David Wilson,Consumer,West,Washington,Seattle
+C10642,Jennifer Miller,Consumer,North,New York,Buffalo
+C10316,Patricia Smith,Consumer,South,Florida,Miami
+C10647,Liam Brown,Consumer,North,Massachusetts,Boston
+C10560,Liam Brown,Corporate,South,Florida,Miami
+C10748,Mary Johnson,Consumer,South,Texas,Houston
+C10228,Sofia Johnson,Consumer,East,New Jersey,Newark
+C10432,Wei Davis,Consumer,South,Georgia,Atlanta
+C10462,James Kumar,Home Office,East,Virginia,Richmond
+C10154,Wei Johnson,Consumer,South,Texas,Dallas
+C10025,Omar Miller,Home Office,West,Colorado,Denver
+C10611,Arjun Khan,Home Office,West,Colorado,Denver
+C10745,Jennifer Chen,Home Office,East,Maryland,Baltimore
+C10711,John Garcia,Consumer,West,California,Los Angeles
+C10295,Aisha Johnson,Consumer,West,California,Los Angeles
+C10572,Omar Davis,Consumer,West,Colorado,Denver
+C10216,Arjun Brown,Consumer,West,California,San Diego
+C10570,Emma Lopez,Consumer,North,New York,Buffalo
+C10782,Arjun Smith,Consumer,West,Washington,Seattle
+C10032,Arjun Wilson,Home Office,East,New Jersey,Newark
+C10114,Elizabeth Brown,Consumer,East,Maryland,Baltimore
+C10694,Aisha Lopez,Consumer,South,Georgia,Atlanta
+C10740,Noah Chen,Consumer,East,Maryland,Baltimore
+C10727,Sofia Johnson,Consumer,West,California,Los Angeles
+C10132,John Taylor,Corporate,North,New York,New York
+C10521,Arjun Wilson,Corporate,South,Florida,Miami
+C10514,Michael Johnson,Corporate,North,Massachusetts,Boston
+C10496,Priya Khan,Corporate,North,New York,Buffalo
+C10765,Arjun Wilson,Consumer,West,California,Los Angeles
+C10624,Robert Johnson,Consumer,West,Washington,Seattle
+C10238,David Wilson,Corporate,West,California,Los Angeles
+C10149,James Williams,Corporate,West,Colorado,Denver
+C10757,Patricia Khan,Corporate,North,Massachusetts,Boston
+C10048,Omar Williams,Consumer,East,Maryland,Baltimore
+C10267,Liam Jones,Consumer,South,Georgia,Atlanta
+C10525,Liam Jones,Consumer,South,Florida,Miami
+C10156,Emma Wilson,Corporate,West,California,Los Angeles
+C10639,Wei Nguyen,Corporate,West,Washington,Seattle
+C10605,James Lopez,Home Office,West,Colorado,Denver
+C10255,Liam Wilson,Consumer,West,California,San Diego
+C10755,Emma Miller,Corporate,West,Colorado,Denver
+C10012,Robert Garcia,Corporate,South,Georgia,Atlanta
+C10191,Mary Kumar,Corporate,East,Maryland,Baltimore
+C10027,Arjun Kumar,Consumer,East,New Jersey,Newark
+C10130,Michael Kumar,Home Office,East,Virginia,Richmond
+C10412,Linda Miller,Consumer,North,New York,New York
+C10773,Priya Johnson,Consumer,West,Washington,Seattle
+C10091,Omar Nguyen,Corporate,West,California,San Diego
+C10273,Emma Johnson,Consumer,North,New York,New York
+C10783,James Khan,Consumer,East,Maryland,Baltimore
+C10772,Sofia Williams,Corporate,West,Washington,Seattle
+C10096,Michael Williams,Corporate,North,New York,Buffalo
+C10301,Elizabeth Khan,Consumer,West,California,Los Angeles
+C10098,Liam Smith,Consumer,North,New York,Buffalo
+C10452,Robert Lopez,Corporate,South,Georgia,Atlanta
+C10299,John Williams,Corporate,West,California,San Diego
+C10414,Priya Davis,Corporate,West,Colorado,Denver
+C10545,James Lopez,Corporate,South,Texas,Houston
+C10399,Emma Wilson,Corporate,South,Texas,Dallas
+C10047,Mary Johnson,Corporate,West,California,Los Angeles
+C10426,Aisha Davis,Corporate,West,California,Los Angeles
+C10516,David Brown,Consumer,West,Colorado,Denver
+C10344,Omar Wilson,Consumer,North,Massachusetts,Boston
+C10396,Omar Wilson,Consumer,East,Maryland,Baltimore
+C10129,Aisha Patel,Consumer,North,Massachusetts,Boston
+C10196,John Davis,Home Office,West,California,San Diego
+C10443,Linda Davis,Consumer,North,New York,Buffalo
+C10366,Michael Davis,Corporate,East,Virginia,Richmond
+C10348,David Lopez,Consumer,South,Texas,Houston
+C10327,Emma Garcia,Consumer,East,Virginia,Richmond
+C10078,Elizabeth Kumar,Corporate,East,North Carolina,Charlotte
+C10329,Priya Davis,Consumer,South,Florida,Miami
+C10194,David Garcia,Corporate,North,Pennsylvania,Philadelphia
+C10430,Mary Davis,Consumer,West,Colorado,Denver
+C10789,Linda Brown,Consumer,West,Colorado,Denver
+C10795,Patricia Garcia,Consumer,South,Florida,Miami
+C10583,Noah Johnson,Home Office,North,Pennsylvania,Philadelphia
+C10095,Robert Jones,Home Office,North,Pennsylvania,Philadelphia
+C10058,John Patel,Corporate,North,New York,New York
+C10668,Omar Khan,Consumer,South,Georgia,Atlanta
+C10211,Linda Chen,Corporate,North,Massachusetts,Boston
+C10575,Robert Brown,Consumer,East,Virginia,Richmond
+C10221,Noah Kumar,Consumer,North,Pennsylvania,Philadelphia
+C10002,Emma Williams,Corporate,North,New York,New York
+C10049,Linda Khan,Corporate,West,California,Los Angeles
+C10588,Wei Lopez,Consumer,North,Massachusetts,Boston
+C10261,Liam Miller,Consumer,South,Texas,Houston
+C10536,Jennifer Wilson,Corporate,North,New York,New York
+C10656,Omar Garcia,Home Office,West,Colorado,Denver
+C10413,Elizabeth Davis,Consumer,West,California,Los Angeles
+C10101,James Khan,Consumer,South,Florida,Miami
+C10097,Sofia Johnson,Corporate,South,Florida,Miami
+C10463,Emma Davis,Corporate,South,Texas,Houston
+C10792,Priya Davis,Consumer,West,California,San Diego
+C10731,Arjun Wilson,Corporate,East,New Jersey,Newark
+C10250,Wei Kumar,Corporate,South,Texas,Dallas
+C10417,Mary Lopez,Corporate,East,New Jersey,Newark
+C10350,Omar Wilson,Consumer,South,Florida,Miami
+C10143,Elizabeth Wilson,Consumer,South,Georgia,Atlanta
+C10761,Priya Davis,Consumer,South,Florida,Miami
+C10226,Patricia Lopez,Consumer,North,New York,New York
+C10038,Arjun Nguyen,Corporate,North,New York,New York
+C10054,John Lopez,Consumer,North,Massachusetts,Boston
+C10286,Priya Jones,Home Office,North,Pennsylvania,Philadelphia
+C10017,John Davis,Consumer,West,California,San Diego
+C10519,Liam Patel,Consumer,West,California,San Diego
+C10158,Emma Jones,Consumer,East,North Carolina,Charlotte
+C10561,James Davis,Consumer,North,New York,New York
+C10376,Michael Kumar,Consumer,South,Texas,Dallas
+C10429,Aisha Chen,Consumer,North,New York,Buffalo
+C10169,Linda Nguyen,Corporate,West,Washington,Seattle
+C10207,Patricia Lopez,Home Office,South,Georgia,Atlanta
+C10428,Arjun Kumar,Consumer,West,California,San Diego
+C10281,Arjun Brown,Corporate,West,California,Los Angeles
+C10715,Mary Garcia,Consumer,East,Maryland,Baltimore
+C10008,Wei Williams,Corporate,West,California,San Diego
+C10140,Michael Miller,Home Office,East,North Carolina,Charlotte
+C10511,Arjun Williams,Consumer,West,California,Los Angeles
+C10280,Michael Jones,Home Office,South,Texas,Dallas
+C10632,Noah Taylor,Home Office,South,Florida,Miami
+C10015,Robert Miller,Consumer,West,Colorado,Denver
+C10651,Mary Taylor,Corporate,North,Pennsylvania,Philadelphia
+C10283,Robert Davis,Home Office,South,Georgia,Atlanta
+C10065,Michael Davis,Home Office,South,Texas,Houston
+C10188,Liam Johnson,Consumer,West,California,San Diego
+C10713,Wei Khan,Consumer,South,Florida,Miami
+C10576,Liam Johnson,Consumer,South,Texas,Dallas
+C10502,Jennifer Chen,Consumer,East,New Jersey,Newark
+C10456,Noah Kumar,Consumer,South,Texas,Dallas
+C10596,Sofia Miller,Consumer,North,Pennsylvania,Philadelphia
+C10552,Robert Kumar,Corporate,South,Texas,Dallas
+C10700,James Kumar,Consumer,South,Georgia,Atlanta
+C10743,Emma Chen,Home Office,North,Pennsylvania,Philadelphia
+C10478,Noah Taylor,Consumer,West,California,Los Angeles
+C10636,Carlos Johnson,Consumer,North,New York,Buffalo
+C10589,David Williams,Corporate,East,North Carolina,Charlotte
+C10152,Aisha Williams,Corporate,North,New York,Buffalo
+C10459,Carlos Lopez,Home Office,North,New York,New York
+C10418,Priya Nguyen,Corporate,West,California,San Diego
+C10533,Sofia Jones,Corporate,North,Pennsylvania,Philadelphia
+C10641,Mary Jones,Home Office,South,Texas,Dallas
+C10686,Jennifer Garcia,Corporate,South,Georgia,Atlanta
+C10604,Liam Chen,Consumer,South,Georgia,Atlanta
+C10118,Emma Taylor,Corporate,South,Florida,Miami
+C10659,David Lopez,Corporate,South,Florida,Miami
+C10712,David Williams,Home Office,South,Texas,Dallas
+C10631,Arjun Smith,Consumer,East,New Jersey,Newark
+C10382,John Wilson,Home Office,South,Texas,Dallas
+C10649,Aisha Taylor,Consumer,West,Colorado,Denver
+C10313,Arjun Lopez,Consumer,North,New York,New York
+C10146,Noah Kumar,Corporate,North,Massachusetts,Boston
+C10563,Sofia Davis,Corporate,West,California,Los Angeles
+C10030,Jennifer Patel,Home Office,North,New York,Buffalo
+C10176,Mary Williams,Home Office,West,California,San Diego
+C10669,Arjun Kumar,Consumer,East,North Carolina,Charlotte
+C10762,Jennifer Nguyen,Corporate,West,California,Los Angeles
+C10746,Liam Nguyen,Corporate,East,Virginia,Richmond
+C10204,Emma Nguyen,Corporate,South,Florida,Miami
+C10771,Michael Nguyen,Corporate,East,Maryland,Baltimore
+C10741,Noah Davis,Consumer,South,Texas,Dallas
+C10100,Emma Davis,Corporate,West,California,San Diego
+C10527,Jennifer Wilson,Consumer,North,New York,Buffalo
+C10448,Robert Patel,Consumer,North,New York,Buffalo
+C10487,Patricia Wilson,Consumer,West,California,San Diego
+C10177,Robert Nguyen,Home Office,North,Pennsylvania,Philadelphia
+C10768,Omar Wilson,Consumer,North,Pennsylvania,Philadelphia
+C10162,Elizabeth Patel,Consumer,West,Washington,Seattle
+C10708,Elizabeth Patel,Consumer,West,Washington,Seattle
+C10528,John Kumar,Consumer,South,Texas,Dallas
+C10667,Wei Lopez,Consumer,East,Virginia,Richmond
+C10189,Elizabeth Davis,Home Office,West,California,San Diego
+C10270,Sofia Lopez,Corporate,West,California,Los Angeles
+C10043,Linda Garcia,Home Office,North,New York,New York
+C10559,Liam Garcia,Consumer,South,Florida,Miami
+C10003,Michael Davis,Consumer,East,North Carolina,Charlotte
+C10742,Carlos Jones,Home Office,North,Pennsylvania,Philadelphia
+C10444,Mary Williams,Corporate,South,Texas,Houston
+C10369,Wei Lopez,Home Office,South,Texas,Dallas
+C10317,Emma Brown,Consumer,East,New Jersey,Newark
+C10231,David Davis,Consumer,West,Colorado,Denver
+C10523,Emma Khan,Home Office,East,Virginia,Richmond
+C10557,James Chen,Corporate,East,North Carolina,Charlotte
+C10145,David Jones,Corporate,South,Georgia,Atlanta
+C10522,Robert Wilson,Corporate,West,Colorado,Denver
+C10219,Carlos Williams,Consumer,South,Texas,Houston
+C10796,John Miller,Home Office,East,North Carolina,Charlotte
+C10574,Omar Nguyen,Home Office,North,Massachusetts,Boston
+C10288,James Williams,Consumer,West,California,San Diego
+C10341,Carlos Davis,Consumer,South,Texas,Dallas
+C10395,Emma Miller,Consumer,North,New York,New York
+C10737,Liam Jones,Consumer,West,California,San Diego
+C10492,Sofia Khan,Consumer,West,Washington,Seattle
+C10558,David Williams,Corporate,West,Colorado,Denver
+C10300,Michael Johnson,Consumer,East,New Jersey,Newark
+C10723,Aisha Chen,Consumer,West,Washington,Seattle
+C10365,Emma Chen,Consumer,South,Georgia,Atlanta
+C10210,John Miller,Consumer,North,Pennsylvania,Philadelphia
+C10554,Jennifer Brown,Consumer,North,New York,New York
+C10616,Priya Davis,Consumer,West,California,Los Angeles
+C10392,Noah Lopez,Consumer,West,California,San Diego
+C10759,Carlos Jones,Consumer,East,Virginia,Richmond
+C10788,Liam Taylor,Consumer,East,Virginia,Richmond
+C10779,Elizabeth Williams,Consumer,West,California,Los Angeles
+C10542,Elizabeth Miller,Home Office,West,California,Los Angeles
+C10610,John Jones,Consumer,West,Colorado,Denver
+C10352,Priya Lopez,Consumer,North,New York,New York
+C10458,Priya Lopez,Corporate,East,Maryland,Baltimore
+C10449,Priya Smith,Consumer,West,California,Los Angeles
+C10475,Michael Wilson,Home Office,West,California,San Diego
+C10548,Mary Johnson,Consumer,East,North Carolina,Charlotte
+C10115,Sofia Lopez,Consumer,West,California,Los Angeles
+C10701,David Jones,Corporate,South,Texas,Houston
+C10227,Emma Chen,Corporate,West,California,Los Angeles
+C10544,Patricia Davis,Consumer,West,Washington,Seattle
+C10175,Priya Khan,Corporate,East,New Jersey,Newark
+C10565,Mary Garcia,Consumer,West,Colorado,Denver
+C10598,Aisha Lopez,Consumer,West,Colorado,Denver
+C10484,James Taylor,Consumer,West,Washington,Seattle
+C10251,Jennifer Williams,Consumer,West,Washington,Seattle
+C10125,Wei Davis,Consumer,West,California,Los Angeles
+C10326,Carlos Wilson,Corporate,North,Pennsylvania,Philadelphia
+C10360,Noah Khan,Consumer,East,New Jersey,Newark
+C10415,Omar Davis,Home Office,South,Georgia,Atlanta
+C10436,Linda Williams,Consumer,West,California,San Diego
+C10387,Wei Davis,Consumer,South,Georgia,Atlanta
+C10780,James Taylor,Consumer,South,Texas,Dallas
+C10105,Carlos Chen,Consumer,North,New York,Buffalo
+C10007,Arjun Patel,Consumer,North,New York,Buffalo
+C10353,Wei Johnson,Corporate,West,Washington,Seattle
+C10799,John Lopez,Corporate,East,New Jersey,Newark
+C10736,Liam Brown,Consumer,North,New York,Buffalo
+C10214,James Garcia,Corporate,North,Massachusetts,Boston
+C10052,Elizabeth Wilson,Consumer,North,New York,Buffalo
+C10495,Michael Wilson,Consumer,West,Washington,Seattle
+C10704,Sofia Kumar,Consumer,West,Washington,Seattle
+C10200,Emma Chen,Consumer,East,New Jersey,Newark
+C10658,Linda Johnson,Home Office,North,Massachusetts,Boston
+C10584,Linda Lopez,Consumer,North,Pennsylvania,Philadelphia
+C10297,Patricia Chen,Consumer,West,Colorado,Denver
+C10305,Jennifer Taylor,Consumer,West,California,San Diego
+C10439,Omar Patel,Consumer,South,Texas,Dallas
+C10315,Omar Lopez,Corporate,South,Texas,Houston
+C10750,Emma Johnson,Consumer,West,Colorado,Denver
+C10081,Michael Nguyen,Consumer,South,Texas,Houston
+C10167,Carlos Taylor,Home Office,West,California,San Diego
+C10749,David Jones,Home Office,North,Massachusetts,Boston
+C10303,Priya Patel,Home Office,South,Texas,Houston
+C10290,Patricia Johnson,Consumer,North,Pennsylvania,Philadelphia
+C10220,Robert Jones,Corporate,West,Colorado,Denver
+C10137,Noah Davis,Corporate,East,New Jersey,Newark
+C10245,Mary Nguyen,Consumer,South,Florida,Miami
+C10508,Patricia Brown,Corporate,East,New Jersey,Newark
+C10205,Patricia Taylor,Home Office,East,Maryland,Baltimore
+C10102,Carlos Jones,Corporate,South,Texas,Dallas
+C10050,Mary Williams,Corporate,North,Massachusetts,Boston
+C10099,Arjun Kumar,Consumer,West,California,San Diego
+C10117,Carlos Jones,Corporate,North,Pennsylvania,Philadelphia
+C10657,Omar Smith,Consumer,North,New York,Buffalo
+C10440,Sofia Garcia,Consumer,South,Florida,Miami
+C10237,John Garcia,Home Office,East,North Carolina,Charlotte
+C10655,Michael Nguyen,Consumer,East,North Carolina,Charlotte
+C10375,Emma Garcia,Consumer,North,Massachusetts,Boston
+C10104,Carlos Garcia,Consumer,North,New York,Buffalo
+C10179,Arjun Nguyen,Consumer,North,New York,New York
+C10293,Sofia Garcia,Consumer,North,Pennsylvania,Philadelphia
+C10568,Elizabeth Davis,Consumer,North,Massachusetts,Boston
+C10338,Michael Chen,Consumer,North,New York,Buffalo
+C10147,Wei Patel,Corporate,South,Texas,Dallas
+C10005,James Garcia,Corporate,North,Pennsylvania,Philadelphia
+C10051,Michael Chen,Home Office,South,Florida,Miami
+C10401,Mary Nguyen,Corporate,West,Washington,Seattle
+C10066,Sofia Jones,Corporate,East,Virginia,Richmond
+C10269,Wei Chen,Consumer,East,North Carolina,Charlotte
+C10718,Carlos Johnson,Home Office,West,California,Los Angeles
+C10518,Priya Davis,Consumer,East,Maryland,Baltimore
+C10390,Omar Kumar,Consumer,South,Georgia,Atlanta
+C10469,Priya Wilson,Corporate,West,California,San Diego
+C10354,Aisha Wilson,Corporate,North,Massachusetts,Boston
+C10067,Jennifer Nguyen,Home Office,West,Washington,Seattle
+C10202,Mary Kumar,Consumer,East,North Carolina,Charlotte
+C10719,Omar Davis,Consumer,North,Pennsylvania,Philadelphia
+C10347,Aisha Kumar,Corporate,North,New York,Buffalo
+C10116,Sofia Taylor,Consumer,North,Pennsylvania,Philadelphia
+C10172,Carlos Brown,Home Office,South,Florida,Miami
+C10602,Linda Patel,Consumer,West,California,Los Angeles
+C10083,Elizabeth Chen,Corporate,South,Georgia,Atlanta
+C10725,Carlos Wilson,Consumer,South,Georgia,Atlanta
+C10257,Elizabeth Patel,Consumer,South,Texas,Dallas
+C10534,Patricia Brown,Consumer,South,Georgia,Atlanta
+C10754,Carlos Davis,Consumer,North,Pennsylvania,Philadelphia
+C10355,Noah Chen,Consumer,North,Massachusetts,Boston
+C10349,Mary Miller,Consumer,West,Colorado,Denver
+C10721,Wei Jones,Consumer,South,Georgia,Atlanta
+C10600,David Johnson,Consumer,South,Georgia,Atlanta
+C10337,Robert Johnson,Consumer,North,New York,Buffalo
+C10579,Michael Jones,Consumer,South,Georgia,Atlanta
+C10627,Sofia Garcia,Corporate,South,Texas,Dallas
+C10053,Noah Brown,Consumer,South,Texas,Houston
+C10498,Liam Williams,Home Office,West,Colorado,Denver
+C10159,Aisha Brown,Home Office,West,California,San Diego
+C10744,Noah Kumar,Consumer,East,Maryland,Baltimore
+C10467,Aisha Miller,Corporate,North,Massachusetts,Boston
+C10703,Noah Miller,Consumer,South,Texas,Houston
+C10535,John Jones,Consumer,South,Florida,Miami
+C10073,Patricia Patel,Home Office,East,Virginia,Richmond
+C10040,Patricia Davis,Corporate,South,Florida,Miami
+C10529,Arjun Patel,Consumer,North,Pennsylvania,Philadelphia
+C10517,David Jones,Home Office,North,New York,Buffalo
+C10248,Noah Wilson,Corporate,West,Washington,Seattle
+C10499,Elizabeth Brown,Consumer,East,Virginia,Richmond
+C10595,Emma Taylor,Consumer,East,New Jersey,Newark
+C10085,Aisha Williams,Consumer,North,New York,New York
+C10493,Sofia Khan,Consumer,North,Massachusetts,Boston
+C10537,John Nguyen,Corporate,South,Georgia,Atlanta
+C10793,Arjun Jones,Consumer,West,California,San Diego
+C10084,Linda Miller,Corporate,North,Massachusetts,Boston
+C10663,Liam Miller,Consumer,South,Texas,Dallas
+C10672,Noah Khan,Home Office,North,Massachusetts,Boston
+C10285,Robert Lopez,Consumer,South,Florida,Miami
+C10648,Emma Lopez,Corporate,West,California,Los Angeles
+C10108,Robert Johnson,Consumer,West,Colorado,Denver
+C10263,Robert Garcia,Home Office,North,Pennsylvania,Philadelphia
+C10578,Priya Chen,Corporate,West,California,San Diego
+C10077,Robert Chen,Consumer,South,Georgia,Atlanta
+C10076,Sofia Smith,Consumer,South,Georgia,Atlanta
+C10664,David Nguyen,Corporate,West,Washington,Seattle
+C10218,Aisha Khan,Consumer,South,Texas,Houston
+C10481,Wei Chen,Corporate,East,North Carolina,Charlotte
+C10728,Noah Kumar,Home Office,East,North Carolina,Charlotte
+C10279,Elizabeth Khan,Consumer,East,New Jersey,Newark
+C10800,Omar Williams,Consumer,South,Florida,Miami
+C10471,Priya Kumar,Home Office,South,Georgia,Atlanta
+C10294,Arjun Williams,Corporate,East,North Carolina,Charlotte
+C10638,Arjun Nguyen,Consumer,North,New York,New York
+C10061,Priya Jones,Consumer,East,Virginia,Richmond
+C10298,Jennifer Wilson,Corporate,North,Pennsylvania,Philadelphia
+C10174,David Chen,Consumer,West,Washington,Seattle
+C10161,Patricia Wilson,Consumer,East,North Carolina,Charlotte
+C10262,Mary Wilson,Consumer,South,Texas,Dallas
+C10340,Omar Brown,Corporate,West,Washington,Seattle
+C10623,Patricia Taylor,Corporate,West,Colorado,Denver
+C10470,Noah Miller,Consumer,South,Georgia,Atlanta
+C10635,Emma Khan,Consumer,South,Florida,Miami
